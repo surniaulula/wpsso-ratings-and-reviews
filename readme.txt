@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.3
+WC Tested Up To: 11.4.1
 Stable Tag: 3.3.0
 
 Adds Ratings and Reviews Features to the WordPress Comments System.
@@ -96,6 +96,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 3.4.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 3.3.0 (2025/12/20)**
 
 * **New Features**
@@ -113,6 +128,10 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WPSSO Core v21.11.0.
 
 == Upgrade Notice ==
+
+= 3.4.0-dev.1 =
+
+(TBD) None.
 
 = 3.3.0 =
 
