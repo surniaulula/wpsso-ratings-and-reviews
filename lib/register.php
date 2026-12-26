@@ -79,11 +79,7 @@ if ( ! class_exists( 'WpssoRarRegister' ) ) {
 
 			if ( is_multisite() && $sitewide ) {
 
-				global $wpdb;
-
-				$db_query = 'SELECT blog_id FROM ' . $wpdb->blogs;
-
-				$blog_ids = $wpdb->get_col( $db_query );
+				$blog_ids = get_sites( array( 'fields' => 'ids', 'number' => 0 ) );
 
 				foreach ( $blog_ids as $blog_id ) {
 
@@ -94,10 +90,7 @@ if ( ! class_exists( 'WpssoRarRegister' ) ) {
 					restore_current_blog();
 				}
 
-			} else {
-
-				call_user_func_array( $method, array( $args ) );
-			}
+			} else call_user_func_array( $method, array( $args ) );
 		}
 
 		private function activate_plugin() {
